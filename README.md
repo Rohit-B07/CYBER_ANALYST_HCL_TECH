@@ -30,6 +30,9 @@ CYBER_PROJECT/
 │   ├── dashboard_full.png     # Full-page screenshot of the dashboard
 │   ├── dashboard_charts.png   # Cropped view of Status and Risk charts
 │   └── dashboard_table.png    # Cropped view of detailed audit table
+├── video/
+│   ├── project_walkthrough.mp4  # High-definition video demonstration of the dashboard
+│   └── project_walkthrough.webm # WebM recording format
 ├── Project_Submission.pdf     # Consolidated formal project submission report
 └── README.md                  # Project documentation
 ```
